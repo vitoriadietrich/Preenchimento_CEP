@@ -1,8 +1,8 @@
-# 📍 Preenchimento Automático de CEP
+# Preenchimento Automático de CEP
 
 Projeto desenvolvido com HTML, CSS e JavaScript para realizar a busca automática de endereços a partir de um CEP informado pelo usuário.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 
 * Consulta de CEP em tempo real
 * Preenchimento automático de endereço
@@ -10,14 +10,14 @@ Projeto desenvolvido com HTML, CSS e JavaScript para realizar a busca automátic
 * Validação de CEP
 * Interface simples e intuitiva
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * HTML5
 * CSS3
 * JavaScript
 * API ViaCEP
 
-## 📂 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```text
 /
@@ -27,11 +27,11 @@ Projeto desenvolvido com HTML, CSS e JavaScript para realizar a busca automátic
 └── README.md
 ```
 
-## 🌐 API Utilizada
+## API Utilizada
 
 * https://viacep.com.br/
 
-## ▶️ Como Executar
+## Como Executar
 
 1. Clone o repositório:
 
@@ -47,7 +47,7 @@ cd preenchimento-cep
 
 3. Abra o arquivo `index.html` em seu navegador.
 
-## 📚 Aprendizados
+## Aprendizados
 
 Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
@@ -58,10 +58,10 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 * Validação de formulários
 * Integração com serviços externos
 
-## 🎯 Objetivo
+## Objetivo
 
 O objetivo deste projeto é demonstrar como utilizar APIs para automatizar o preenchimento de formulários, melhorando a experiência do usuário e reduzindo erros de digitação.
 
-## 👨‍💻 Autor
+## Autor
 
 Desenvolvido por **Vitória Dietrich**.
